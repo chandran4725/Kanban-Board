@@ -207,13 +207,13 @@ function addTask(title, desc, date, column) {
 }
 
 function updateLocalStorage(title) {
-    columns.forEach((col) => {
-        taskData[col.id] = Array.from(tasks)
-            .filter(task => task.title!== title)
-           
+    Object.keys(taskData).forEach((columnId) => {
+        taskData[columnId] = taskData[columnId].filter(
+            task => task.title !== title
+        );
+    });
 
-        localStorage.setItem("tasks", JSON.stringify(taskData));
-    })
+    localStorage.setItem("tasks", JSON.stringify(taskData));
 }
 
 
