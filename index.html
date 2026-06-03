@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KANBAN BOARD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <nav>
+            <div class="left">KANBAN BOARD</div>
+            <div class="right">
+                <button id="addTask">ADD NEW TASK</button>
+            </div>
+        </nav>
+
+        <section class="board">
+            <div id="todo" class="task-column">
+                <div class="heading">
+                    <div class="left">TO DO</div>
+                    <div class="right">COUNT</div>
+                </div>
+
+                <!-- <div draggable="true" class="task">
+                    <h2>TASK 1</h2>
+                    <p class="desc">Description For Task 1</p>
+                    <p class="date">Date</p>
+                    <button>DELETE</button>
+                </div> -->
+            </div>
+            <div id="progress" class="task-column">
+                <div class="heading">
+                    <div class="left">IN PROGRESS</div>
+                    <div class="right">COUNT</div>
+                </div>
+
+
+            </div>
+            <div id="done" class="task-column">
+                <div class="heading">
+                    <div class="left">DONE</div>
+                    <div class="right">COUNT</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    
+
+    <div class="inputTask model">
+        <div class="bg"></div>
+        <div class="center">
+            <input id="title" type="text" placeholder="Enter Task Title" required>
+            <textarea name="" id="desc" cols="30" rows="10" placeholder="Enter Task Description" required></textarea>
+            <input type="date" name="" id="date" required>
+            <button id="addTaskInput">ADD TASK</button>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
